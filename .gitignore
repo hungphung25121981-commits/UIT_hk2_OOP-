@@ -1,0 +1,23 @@
+
+.vs/
+
+# Các thư mục chứa file build & file thực thi
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+
+# Các file trung gian & thực thi
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.ipch
+*.pch
+*.log
+*.tlog
+
+# File cấu hình cá nhân
+*.user
+*.suo
